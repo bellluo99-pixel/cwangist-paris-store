@@ -1,0 +1,39 @@
+:root {
+  /* Parisian Limestone & Atelier Palette */
+  --bg-canvas: #f7f4ee;
+  --bg-surface: #fcfbf8;
+  --bg-plinth: #f2eee6;
+  --bg-stone: #ebe5da;
+  --bg-deep: #1b1a18;
+  --bg-deep-soft: #262421;
+
+  --ink-primary: #1c1b19;
+  --ink-secondary: #57534b;
+  --ink-muted: #8a847a;
+  --ink-inverse: #f7f4ee;
+  --ink-inverse-muted: rgba(247, 244, 238, 0.72);
+
+  --accent-clay: #4d564b;
+  --accent-clay-soft: #e6eae4;
+  --accent-champagne: #9c825f;
+  --accent-rose: #c79ea4;
+  --accent-azure: #6a9fb9;
+
+  --line-hairline: rgba(28, 27, 25, 0.11);
+  --line-medium: rgba(28, 27, 25, 0.22);
+  --line-inverse: rgba(247, 244, 238, 0.16);
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', 'Didot', Georgia, serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Spacing & Layout */
+  --container-max: 1320px;
+  --gutter: clamp(1.25rem, 3vw, 3rem);
+  --section-py: clamp(4.5rem, 8vw, 7.5rem);
+
+  /* Motion */
+  --ease-atelier: cubic-bezier(0.22, 1, 0.36, 1);
+  --shadow-subtle: 0 20px 50px -24px rgba(28, 27, 25, 0.14);
+  --shadow-drawer: -12px 0 48px rgba(18, 17, 15, 0.18);
+}
